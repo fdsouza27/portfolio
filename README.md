@@ -23,6 +23,21 @@
 
 ## Work Experience  
 
+### **Data Analyst @ Freedom House Recovery Center** *(July 2025 - Present)*  
+- Develop customized reports by preprocessing and transforming data extracted from Electronic Health Records (EHR). 
+- Extract, join, and transform data from multiple relational database tables using **SQL** to support reporting and the development of interactive **Power BI dashboards**. 
+- Manage and track follow-up assessments to monitor assessment completion and clinical outcomes. 
+- Collaborate with cross-functional teams to identify data requirements and deliver actionable, data-driven insights. 
+- Present analytical findings to leadership and stakeholders to support data-informed decision-making. 
+**Skills: SQL, Power BI, Data Preprocessing, Reporting, Data Management, Advanced Excel**
+
+### **Clinical Data Analyst @ WinFully on Technologies** *(April 2025 - May 2025)*  
+- Collaborated on healthcare interoperability projects involving **C-CDA to FHIR clinical data mapping** across clinical document templates. 
+- Mapped clinical data elements with a focus on **LOINC codes, OIDs, C-CDA elements, and corresponding FHIR resources** to support standardized healthcare data exchange. 
+- Cross-referenced clinical documents extracted from **CommonWell Health Alliance** with records in the application database. 
+- Performed record count validation and data reconciliation to verify data consistency and completeness across systems. 
+**Skills: Healthcare Interoperability, Clinical Data Mapping (C-CDA to FHIR), LOINC, GCP, SQL, Data Validation, Project Management**
+
 ### **Research Analyst @ Health Technology Lab, Indiana University** *(April 2024 - December 2024)*  
 **Capstone - Spatio-cognitive abilities and its association with executive functions: A Study using Virtual Reality** 
 [🔗 View Repo](https://github.com/fdsouza27/ExecutiveFunctions-Cognition)
