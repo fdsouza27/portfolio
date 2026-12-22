@@ -38,7 +38,7 @@
 - Performed record count validation and data reconciliation to verify data consistency and completeness across systems. 
 **Skills: Healthcare Interoperability, Clinical Data Mapping (C-CDA to FHIR), LOINC, GCP, SQL, Data Validation, Project Management**
 
-### **Research Analyst @ Health Technology Lab, Indiana University** *(April 2024 - December 2024)*  
+### **Research Analyst @ Health Technology Lab, Indiana University** *(April 2024 - March 2025)*  
 **Capstone - Spatio-cognitive abilities and its association with executive functions: A Study using Virtual Reality** 
 [🔗 View Repo](https://github.com/fdsouza27/ExecutiveFunctions-Cognition)
 - Analyzed VR based real-time data from young adults to investigate the relationship between spatio-cognitive abilities and executive functioning, with performance compared across distinct levels of visual complexity.    
